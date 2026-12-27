@@ -1,64 +1,54 @@
 <p align="center">
-  <img src="capa.svg" alt="Alice Eduarda — Dados e Desenvolvimento Web" width="100%">
+  <img src="capa.svg" alt="Alice Eduarda, Análise de Dados e BI" width="100%">
 </p>
+
+<img align="right" width="260" alt="" src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif">
 
 ### Olá! Eu sou a Alice Eduarda 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na UNISUAM (conclusão em 2026), no Rio de Janeiro.
-Gosto de transformar **dados em respostas** e **ideias em sistemas que funcionam.**
+Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNISUAM, no Rio de Janeiro, e sou técnica em Logística.
 
-Antes da tecnologia, trabalhei com **administração e logística**. Dessa experiência trouxe o hábito
-de olhar primeiro para o **problema do negócio** e só depois para a ferramenta.
+Gosto de transformar **dados em respostas** e **ideias em sistemas que funcionam**. Já trabalhei com administração e logística, e trouxe de lá o hábito de olhar primeiro para o **problema do negócio** e só depois para a ferramenta.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E0A070?style=for-the-badge)](https://www.linkedin.com/in/aliceeduarda-mth)
+
+<br clear="both">
+
+### 📊 Números dos meus projetos
+
+<p align="center">
+  <img src="numeros.svg" alt="6,8x mais notas baixas com atraso, 95.824 pedidos analisados, 231 mil coletas de diesel, Acre 27% mais caro que Pernambuco" width="100%">
+</p>
 
 ### 🚀 Projetos em destaque
 
 | | Projeto | Destaque |
 |---|---|---|
-| 📦 | **[Análise de E-commerce Olist](https://github.com/aliceeduarda/analise-ecommerce-olist)** | Por que o cliente dá nota baixa? Pedidos com atraso têm 6,8x mais chance. SQL, modelo estrela e Power BI |
-| ⛽ | **[Custo de Combustível de Frota](https://github.com/aliceeduarda/custo-diesel-frota-anp)** | 231 mil coletas de preço de diesel da ANP, do SQL ao Power BI: onde e quando abastecer mais barato |
+| 📦 | **[Análise de E-commerce Olist](https://github.com/aliceeduarda/analise-ecommerce-olist)** | O que leva o cliente a dar nota baixa? SQL, modelo estrela e Power BI |
+| ⛽ | **[Custo de Combustível de Frota](https://github.com/aliceeduarda/custo-diesel-frota-anp)** | Onde e quando abastecer mais barato, do SQL ao Power BI |
 | 🛒 | **[TechStore](https://github.com/aliceeduarda/TechStore-Ecommerce)** · [ver no ar](https://techstore-alice.infinityfreeapp.com) | E-commerce full-stack publicado online |
----
-
-### 🧭 Como eu trabalho
-
-- **Problema antes da ferramenta:** começo entendendo quem vai usar e o que precisa ser resolvido — seja um dashboard ou um sistema
-- **Funcionando de verdade:** testo o que construo a cada etapa e publico o resultado
-- **Organização:** estrutura clara de pastas, nomes padronizados e commits pequenos, com mensagens claras
-- **Documentação que explica:** README com o problema, o processo, as decisões e as limitações de cada projeto
----
 
 ### 🛠️ Tecnologias
 
 **Dados**
 
-![SQL](https://img.shields.io/badge/SQL-2E4A30?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-2E4A30?style=for-the-badge&logo=mysql&logoColor=F5EFE6)
-![Power BI](https://img.shields.io/badge/Power%20BI-2E4A30?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-2E4A30?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E4A30?style=for-the-badge&logo=python&logoColor=F5EFE6)
+![SQL](https://img.shields.io/badge/SQL-0B1710?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-0B1710?style=for-the-badge&logo=mysql&logoColor=4ADE80) ![Power BI](https://img.shields.io/badge/Power%20BI-0B1710?style=for-the-badge) ![DAX](https://img.shields.io/badge/DAX-0B1710?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-0B1710?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-0B1710?style=for-the-badge&logo=python&logoColor=4ADE80)
 
-**Web**
+**Desenvolvimento**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-2E4A30?style=for-the-badge&logo=javascript&logoColor=C9895B)
-![React](https://img.shields.io/badge/React-2E4A30?style=for-the-badge&logo=react&logoColor=F5EFE6)
-![Node.js](https://img.shields.io/badge/Node.js-2E4A30?style=for-the-badge&logo=nodedotjs&logoColor=F5EFE6)
-![PHP](https://img.shields.io/badge/PHP-2E4A30?style=for-the-badge&logo=php&logoColor=F5EFE6)
-![HTML](https://img.shields.io/badge/HTML-2E4A30?style=for-the-badge&logo=html5&logoColor=F5EFE6)
-![CSS](https://img.shields.io/badge/CSS-2E4A30?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1710?style=for-the-badge&logo=javascript&logoColor=4ADE80) ![React](https://img.shields.io/badge/React-0B1710?style=for-the-badge&logo=react&logoColor=4ADE80) ![Node.js](https://img.shields.io/badge/Node.js-0B1710?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80) ![PHP](https://img.shields.io/badge/PHP-0B1710?style=for-the-badge&logo=php&logoColor=4ADE80) ![HTML](https://img.shields.io/badge/HTML-0B1710?style=for-the-badge&logo=html5&logoColor=4ADE80) ![CSS](https://img.shields.io/badge/CSS-0B1710?style=for-the-badge)
 
 **Ferramentas**
 
-![Git](https://img.shields.io/badge/Git-2E4A30?style=for-the-badge&logo=git&logoColor=F5EFE6)
-![GitHub](https://img.shields.io/badge/GitHub-2E4A30?style=for-the-badge&logo=github&logoColor=F5EFE6)
-![Git Bash](https://img.shields.io/badge/Git%20Bash-2E4A30?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS%20Code-2E4A30?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-2E4A30?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS%20(fundamentos)-2E4A30?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-0B1710?style=for-the-badge&logo=git&logoColor=4ADE80) ![GitHub](https://img.shields.io/badge/GitHub-0B1710?style=for-the-badge&logo=github&logoColor=4ADE80) ![VS Code](https://img.shields.io/badge/VS%20Code-0B1710?style=for-the-badge) ![AWS (fundamentos)](https://img.shields.io/badge/AWS%20%28fundamentos%29-0B1710?style=for-the-badge)
 
----
+### 🧭 Como eu trabalho
 
-### 📫 Vamos conversar?
+<img align="right" width="240" alt="" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-C9895B?style=for-the-badge)](https://www.linkedin.com/in/aliceeduarda-mth)
+- **Problema antes da ferramenta:** começo entendendo quem vai usar e o que precisa ser resolvido
+- **Funcionando de verdade:** testo o que construo a cada etapa e publico o resultado
+- **Organização:** pastas claras, nomes padronizados e commits pequenos
+- **Documentação que explica:** o problema, o processo, as decisões e as limitações de cada projeto
+
+<br clear="both">
